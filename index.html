@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRIDGE CO.,LTD.</title>
+  <meta name="description" content="中古車保証は最長3年。他店購入車の保証修理や無料点検もお任せください。">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Noto Sans JP', sans-serif; line-height: 1.6; color: #333; background: #faf7f0; }
+    a { color: #bfa45a; text-decoration: none; }
+    nav {
+      position: fixed; top: 0; left: 0; width: 100%; background: rgba(255,255,255,0.95); border-bottom: 1px solid #e8dcc3; z-index: 100; }
+    nav .wrapper { max-width: 1000px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: .5rem 1rem; }
+    nav .brand { display: flex; align-items: center; font-weight: 700; font-size: 1.2rem; color: #bfa45a; }
+    nav .brand .logo { width: 36px; height: 36px; margin-right: .5rem; border-radius: 50%; background: radial-gradient(circle at center, #f8e7b1, #e9c77e 60%, #d6a852); display:flex; align-items:center; justify-content:center; color:#fff; font-weight:bold; }
+    nav ul { list-style: none; display: flex; gap: 1.2rem; }
+    nav ul li a { color: #bfa45a; font-weight: 500; }
+    nav ul li a:hover { color: #e3c87a; }
+    header.hero { height: 65vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; color:#fff; margin-top:3.5rem; background: linear-gradient(135deg,#f9e9b7, #f1c76a 50%, #d4a54f); }
+    header.hero h1 { font-size: 2.8rem; margin-bottom: .5rem; letter-spacing:.05em; }
+    header.hero p { font-size: 1.1rem; }
+    section { padding: 3rem 1rem; max-width: 1000px; margin: 0 auto; }
+    section h2 { font-size: 1.8rem; margin-bottom: 1rem; color: #bfa45a; border-left: 4px solid #bfa45a; padding-left: .5rem; }
+    .services-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:1.5rem; margin-top:1rem; }
+    .service-item { background:#fff; padding:1.5rem; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.05); transition:transform 0.2s, box-shadow 0.2s; }
+    .service-item:hover { transform:translateY(-4px); box-shadow:0 4px 12px rgba(0,0,0,0.1); }
+    .service-item h3 { font-size: 1.3rem; margin-bottom:.5rem; color:#bfa45a; }
+    .service-item .icon { font-size:2rem; margin-bottom:.5rem; color:#bfa45a; }
+    #inspection { background: #eef5f9; border-top:1px solid #dbe3e8; border-bottom:1px solid #dbe3e8; }
+    #contact { background:#f8f0e5; border-top:1px solid #eadcd0; text-align:center; }
+    #contact form { max-width:600px; margin:1rem auto; display:flex; flex-direction:column; gap:1rem; }
+    #contact label { margin-bottom:.3rem; font-weight:600; color:#bfa45a; }
+    #contact input { padding:.6rem; border:1px solid #e1d6be; border-radius:4px; font-size:1rem; }
+    #contact input:focus { outline:none; border-color:#bfa45a; box-shadow:0 0 3px rgba(191,164,90,0.4); }
+    #contact button { align-self:flex-start; background:#bfa45a; color:#fff; padding:.8rem 1.5rem; border:none; border-radius:4px; cursor:pointer; font-weight:600; }
+    #contact button:hover { background:#9f8643; }
+    #contact .note { font-size:.8rem; color:#666; max-width:600px; margin:.5rem auto; line-height:1.5; }
+    footer { background:#bfa45a; color:#fff; text-align:center; padding:1rem 0; font-size:.9rem; }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <div id="top"></div>
+  <nav>
+    <div class="wrapper">
+      <a href="#top" class="brand"><span class="logo">B</span>BRIDGE CO.,LTD.</a>
+      <ul>
+        <li><a href="#about">当店について</a></li>
+        <li><a href="#services">サービス</a></li>
+        <li><a href="#warranty">中古車保証</a></li>
+        <li><a href="#inspection">無料点検</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </nav>
+  <header class="hero">
+    <h1>BRIDGE CO.,LTD.</h1>
+    <p>中古車保証は最長3年。他店購入車の保証修理もお任せください。</p>
+  </header>
+  <section id="about">
+    <h2>当店について</h2>
+    <p>奈良県桜井市にある自動車販売・整備店です。新車・新古車・中古車販売、自動車買取、事故受付、レンタカー代理店業務、パーツ販売・取付、カーフィルム施工、板金修理、車検・整備までワンストップで対応します。オートローンやオートリース、クレジットカード決済にも対応します。</p>
+    <p>所在地：奈良県桜井市西之宮228‑93 ／ 代表：橋本 大資</p>
+  </section>
+  <section id="services">
+    <h2>サービス</h2>
+    <div class="services-grid">
+      <div class="service-item">
+        <div class="icon"><i class="fas fa-car-side"></i></div>
+        <h3>車両販売・買取</h3>
+        <p>国産全メーカーの新車や新古車、中古車を販売。また不要車の買取も行っています。</p>
+      </div>
+      <div class="service-item">
+        <div class="icon"><i class="fas fa-tools"></i></div>
+        <h3>車検・整備</h3>
+        <p>経験豊富な整備士が車検や各種点検整備を実施し、板金修理や塗装にも対応します。</p>
+      </div>
+      <div class="service-item">
+        <div class="icon"><i class="fas fa-cogs"></i></div>
+        <h3>パーツ販売・取付</h3>
+        <p>タイヤやカーナビなど各種パーツの販売・取付、カーフィルム施工やカスタムもお任せください。</p>
+      </div>
+      <div class="service-item">
+        <div class="icon"><i class="fas fa-life-ring"></i></div>
+        <h3>レンタカー・事故受付</h3>
+        <p>急なトラブル時も安心。レンタカー代理店業務や事故受付窓口を設け、万が一の際もサポートします。</p>
+      </div>
+    </div>
+  </section>
+  <section id="warranty">
+    <h2>中古車保証</h2>
+    <p>当店は中古車保証取扱店で、<strong>保証期間は最長3年</strong>まで選択可能です。プレミア保証を除き、他店で購入された車両の保証修理にも対応します。保証修理認証工場として安心してお任せいただけます。</p>
+    <p>保証に関するご質問やご相談もお気軽にお問い合わせください。</p>
+  </section>
+  <section id="inspection">
+    <h2>無料点検 実施中</h2>
+    <p><strong>保証に加入した“そのまま”で終わっていませんか？</strong></p>
+    <p>✅ 「保証に入ったけど、どう使えばいいか分からない」<br>
+       ✅ 「車は元気そうだから点検しなくても大丈夫…？」<br>
+       ✅ 「保証期間が残っているのに一度も使ったことがない…」</p>
+    <p>そんなあなたのために、当店では<strong>無料点検サービス</strong>を実施しています。</p>
+    <h3>対象のお客様</h3>
+    <p>🔵 ニッポンメンテナンスシステムの保証（買得典など）加入者…点検無料・見積り無料・保証修理手続きすべて代行。保証対象部品の故障が見つかれば実費負担ゼロで修理できる可能性があります。</p>
+    <p>🟡 保証未加入や期限切れの方…点検・見積り無料。修理が必要な場合はご希望に応じて有料対応いたします。</p>
+    <p>📌 プレミア保証は当店では対応しておりませんのでご了承ください。</p>
+    <h3>店長の想い</h3>
+    <p>車は家族や仕事を支える大切な相棒です。せっかく保証に加入したなら、きちんと活用し「何もない今だからこそ、点検を」。長く大切に乗るための第一歩として無料点検をご利用ください。</p>
+    <p><strong>点検・見積り完全無料／ご相談だけでも歓迎です！</strong></p>
+  </section>
+  <section id="contact">
+    <h2>お問い合わせ</h2>
+    <p>お問い合わせは以下のメールフォームのみで承っています。お気軽にご相談ください。</p>
+    <form onsubmit="sendMail(event)">
+      <label for="name">お名前（カタカナ）</label>
+      <input type="text" id="name" required placeholder="ヤマダ タロウ" />
+      <label for="contact">連絡先</label>
+      <input type="text" id="contactField" required placeholder="電話番号またはメールアドレス" />
+      <label for="car">車の年式・車種（車検修理・保証修理の場合）</label>
+      <input type="text" id="car" placeholder="例：2015年式プリウス" />
+      <label for="time1">連絡可能日時（第1候補）</label>
+      <input type="text" id="time1" required placeholder="例：8月10日 10:00〜12:00" />
+      <label for="time2">連絡可能日時（第2候補）</label>
+      <input type="text" id="time2" required placeholder="例：8月11日 14:00〜16:00" />
+      <label for="pref">お住まいの都道府県</label>
+      <input type="text" id="pref" required placeholder="奈良県" />
+      <button type="submit">メールで送信</button>
+    </form>
+    <p class="note">※いたずらや間違いを防ぐため、上記項目のみご入力ください。送信ボタンを押すとメールソフトが起動します。</p>
+    <p>営業時間・休日：不定休</p>
+  </section>
+  <footer>
+    <p>&copy; 2025 BRIDGE CO.,LTD. All rights reserved.</p>
+  </footer>
+  <script>
+    function sendMail(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const contact = document.getElementById('contactField').value.trim();
+      const car = document.getElementById('car').value.trim();
+      const time1 = document.getElementById('time1').value.trim();
+      const time2 = document.getElementById('time2').value.trim();
+      const pref = document.getElementById('pref').value.trim();
+      let body = '';
+      body += 'お名前（カタカナ）：' + name + '\\n';
+      body += '連絡先：' + contact + '\\n';
+      body += '車の年式・車種：' + car + '\\n';
+      body += '連絡可能日時（第1候補）：' + time1 + '\\n';
+      body += '連絡可能日時（第2候補）：' + time2 + '\\n';
+      body += 'お住まいの都道府県：' + pref + '\\n';
+      const subject = encodeURIComponent('お問い合わせ');
+      const mailBody = encodeURIComponent(body);
+      window.location.href = 'mailto:bridge.co.ltd.hashimoto@gmail.com?subject=' + subject + '&body=' + mailBody;
+    }
+  </script>
+</body>
+</html>
